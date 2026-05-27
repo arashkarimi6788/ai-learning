@@ -1,0 +1,8 @@
+anthropic
+python-dotenv
+tiktoken
+pypdf2
+gradio
+chromadb
+sentence-transformers
+langchain
