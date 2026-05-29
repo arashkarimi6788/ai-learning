@@ -1,0 +1,42 @@
+Python is the dominant programming language in artificial intelligence and machine learning.
+It was created by Guido van Rossum and first released in 1991.
+Python's simple syntax makes it ideal for rapid prototyping in AI research.
+The language supports multiple programming paradigms including procedural, object-oriented,
+and functional programming. Python has a massive ecosystem of libraries and frameworks.
+
+The most important Python libraries for AI are PyTorch and TensorFlow for deep learning,
+scikit-learn for classical machine learning, and HuggingFace Transformers for working
+with pre-trained language models like BERT, GPT, and Claude. NumPy and Pandas are
+essential for data manipulation. Matplotlib and Seaborn are used for visualization.
+Jupyter notebooks are commonly used for experimentation and sharing results.
+
+Anthropic built Claude using a technique called Constitutional AI, or CAI.
+Constitutional AI trains models to be helpful, harmless, and honest by having
+the model critique and revise its own outputs against a set of principles.
+This approach was developed as an alternative to purely human feedback based training.
+The constitution is a set of principles Claude uses to evaluate its own responses.
+Anthropic was founded in 2021 by Dario Amodei, Daniela Amodei, and other former OpenAI researchers.
+
+Large language models like Claude work by predicting the next token in a sequence.
+They are trained on massive datasets of text from the internet, books, and code.
+The transformer architecture, introduced in the 2017 paper Attention Is All You Need,
+is the foundation of all modern LLMs including Claude, GPT-4, and Gemini.
+Training these models requires enormous amounts of compute, often thousands of GPUs
+running for weeks or months. The cost of training a frontier model can exceed 100 million dollars.
+
+Retrieval Augmented Generation, or RAG, is a technique that combines LLMs with external knowledge.
+Instead of relying solely on the model's training data, RAG retrieves relevant documents
+from a database and injects them into the prompt as context. This reduces hallucination
+and allows the model to answer questions about private or recent data it was never trained on.
+RAG systems typically use vector databases like ChromaDB, Pinecone, or Weaviate to store
+and retrieve document embeddings efficiently. The quality of chunking and embedding
+models significantly affects the accuracy of retrieval.
+
+Germany has a growing AI job market with major hubs in Berlin, Munich, and Hamburg.
+Companies like Aleph Alpha, DeepL, Celonis, and SAP are building large AI teams.
+Most technical AI roles in German companies require Python, cloud experience,
+and hands-on knowledge of LLM APIs and RAG systems. Salaries for LLM Engineers
+in Germany typically range from 65000 to 120000 euros depending on experience.
+Berlin is known for startups while Munich has more enterprise and automotive AI companies.
+Many German tech companies work primarily in English making language less of a barrier
+for international candidates. The demand for AI engineers in Germany grew by over 40 percent in 2024.
